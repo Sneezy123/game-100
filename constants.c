@@ -1,0 +1,3 @@
+int SCREEN_WIDTH = 900;
+int SCREEN_HEIGHT = 600;
+float GRAVITY = 400.0f;
